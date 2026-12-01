@@ -1,10 +1,10 @@
 import clsx from 'clsx';
 
 const tone = {
-  Low: 'bg-blue-500/15 text-blue-300 border-blue-400/30',
-  Medium: 'bg-yellow-500/15 text-yellow-300 border-yellow-400/30',
-  High: 'bg-orange-500/15 text-orange-300 border-orange-400/30',
-  Critical: 'bg-red-500/15 text-red-300 border-red-400/30'
+  Low: 'bg-[#31493C]/60 text-[#E8F1F2] border-[#7A9E7E]/25',
+  Medium: 'bg-[#7A9E7E]/25 text-[#E8F1F2] border-[#B3EFB2]/30',
+  High: 'bg-[#B3EFB2]/18 text-[#E8F1F2] border-[#B3EFB2]/40',
+  Critical: 'bg-[#001A23]/80 text-[#E8F1F2] border-[#7A9E7E]/35'
 };
 
 export default function SeverityBadge({ severity }) {
@@ -12,7 +12,7 @@ export default function SeverityBadge({ severity }) {
     <span
       className={clsx(
         'inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold',
-        tone[severity] || 'bg-slate-500/15 text-slate-200 border-slate-400/30'
+        tone[severity] || 'bg-[#31493C]/60 text-[#E8F1F2] border-[#7A9E7E]/25'
       )}
     >
       {severity}
